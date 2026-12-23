@@ -1,0 +1,21 @@
+{
+  "tpd": 189.1,
+  "per_pass": 31.6,
+  "overall": 93.9,
+  "recycle_ratio": 2.3,
+  "inert_inlet": 10.0,
+  "nh3_outlet": 18.5,
+  "nh3_recycle": 2.9,
+  "kwh_per_t": 294.5,
+  "iterations": 378.0,
+  "mass_error": 5.3e-07,
+  "k_error_400_600_pct": 7.0,
+  "k_error_300_pct": 13.0,
+  "cases": 65,
+  "per_pass_400c": 43.5,
+  "per_pass_500c": 21.7,
+  "tpd_purge_1": 196.7,
+  "tpd_purge_10": 166.9,
+  "inert_purge_1": 21.8,
+  "inert_purge_10": 3.8
+}
